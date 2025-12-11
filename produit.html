@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charme Extrait — Produits</title>
+  <meta name="description" content="Découvrez les parfums de Charme Extrait.">
+    <script src="app.js" defer></script>
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #e5e5f0;
+        color: #333;
+        min-height: 100vh;
+    }
+
+    header {
+        text-align: center;
+        padding: 20px 0;
+        background-color: #c9c9d5;
+        border-bottom: 1px solid #aaa;
+    }
+
+    header h1 {
+        font-size: 2.2em;
+        font-weight: normal;
+        margin: 0;
+        padding-top: 50px;
+    }
+
+    header p {
+        display: none;
+    }
+
+    header hr {
+        display: none;
+    }
+
+    main {
+        padding: 20px 40px;
+    }
+
+    .page-title {
+        font-size: 2em;
+        font-weight: bold;
+        color: #333;
+        margin-top: 0;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .product-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center; 
+        padding: 0;
+        
+    }
+
+    .product-item {
+        background-color: #ffffff;
+        border: 1px solid #ddd;
+        padding: 15px;
+        text-align: center;
+        transition: all 0.3s ease;
+        min-width: 500px;
+        margin: 0;
+        width: 500px;
+        cursor: pointer;
+        transition: all 1s ease
+                    width 0.5s ease;
+        position: relative;
+        overflow-wrap: hidden;
+    }
+
+    .product-item:hover {
+        box-shadow: 0 6px 50px rgba(0, 0, 0, 1);
+        background-color: #ffffff;
+        width: 800px;
+
+        
+    }
+    .product-item:hover .off{
+        opacity: 1;
+    }
+    .product-item:hover .acheter{
+        background-color: rgb(252, 201, 201);
+    }
+    
+
+    .product-item img {
+        width: 100%;
+        height: auto;
+        max-height: 250px;
+        object-fit: contain;
+        margin-bottom: 15px;
+        display: block;
+        transition: all 0.3s ease;
+    }
+
+   
+
+    .product-item h3 {
+        font-size: 1.1em;
+        margin: 0 0 10px 0;
+        color: #333;
+        font-weight: bold;
+    }
+
+    .product-item a {
+        display: inline-block;
+        padding: 8px 20px;
+        margin-top: 10px;
+        background-color: #ffffff;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 4px;
+        transition: background-color 0.3s ease;
+    }
+    .off{
+        opacity: 0;
+    }
+    
+
+    .product-item:hover img{
+        transform: translateX(-170px);
+    }
+
+    
+
+    @media (max-width: 900px) {
+        .product-grid {
+            grid-template-columns: repeat(2, 1fr); 
+        }
+    }
+
+    @media (max-width: 600px) {
+        .product-grid {
+            grid-template-columns: 1fr; 
+            padding: 0;
+        }
+    }
+    .en-stock {
+        display: inline-block;
+        margin-top: 10px;
+        color: green;
+        font-size: 0.9em;
+        font-weight: bold;
+    }
+    .acheter {
+        display: inline-block;
+        padding: 8px 20px;
+        margin-top: 10px;
+        color: red;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 4px;
+        background-color: #ffffff;
+        transition: background-color 0.3s ease;
+    }
+    .description {
+        position: absolute;
+        top: 20px;
+        width: 40%;
+        right: 5%;
+        transition: opacity 1s ease;
+        text-align: start;
+    }
+    .acheter {
+        border: none;
+    }
+
+</style>
+</head>
+<body>
+  <header>
+    <h1>Charme Extrait</h1>
+    <p>Maison de parfums artisanale</p>
+    <hr>
+  </header>
+
+ <main>
+    <h2 class="page-title">Notre Collection de Parfums</h2>
+
+    <div class="product-grid">
+
+      <div class="product-item">
+        <img src="assets/inv.jpg" alt="Invictus Eau de Parfum">
+        <h3>Invictus</h3>
+        <div class="details off">
+            <p class="description">Invectuce est un parfum énergique et moderne qui s’ouvre sur des notes fraîches de pamplemousse et de feuilles de laurier. Son cœur révèle une harmonie dynamique d’ambre gris et de jasmin, renforçant son caractère puissant. En fond, le bois de gaïac et le patchouli apportent une profondeur masculine et élégante, laissant un sillage affirmé et irrésistible.</p>
+            <span class="en-stock" > en stock </span>
+            <button  class="acheter" id="1">acheter</button>
+
+        </div>
+      </div>
+
+      <div class="product-item">
+        <img src="assets/au.jpg" alt="Aube Eau de Toilette">
+        <h3>Aube</h3>
+<div class="details off">
+<p class="description">Aube est une fragrance lumineuse qui s’ouvre sur des notes fraîches de bergamote et de mandarine, évoquant la douceur d’un matin naissant. En cœur, un bouquet délicat de fleur d’oranger et de jasmin apporte une touche élégante et réconfortante. Le fond, réchauffé par la vanille douce et le musc blanc, laisse sur la peau un sillage tendre et apaisant.</p>
+<span class="en-stock" > en stock </span>
+            <button  class="acheter" id="2">acheter</button>      </div></div>
+
+      <div class="product-item">
+        <img src="assets/nui.jpg" alt="Nuit Extrait">
+        <h3>La Nuit</h3>
+<div class="details off">
+    <p class="description">La Nuit est une fragrance mystérieuse et envoûtante qui s’ouvre sur des notes sensuelles de poire noire et de bergamote. Son cœur mêle la chaleur de la vanille et la profondeur de la fleur de datura pour créer une aura séduisante. En fond, le patchouli et l’encens apportent une intensité sombre et élégante, parfaite pour les soirées et les moments raffinés.</p>
+<span class="en-stock" > en stock </span>
+            <button  class="acheter" id="3">acheter</button>      </div></div>
+
+      <div class="product-item">
+        <img src="assets/cui.jpg" alt="Cuir Mystique">
+        <h3>Cuir Mystique</h3>
+<div class="details off">
+<p class="description">Cuir Mystique est un parfum profond et sophistiqué qui s’ouvre sur des notes épicées de safran et de poivre rose. Son cœur dévoile un cuir noble adouci par la fleur d’iris, créant une harmonie élégante et mystérieuse. En fond, le bois de santal et l’ambre sombre apportent une chaleur envoûtante et durable.</p>
+<span class="en-stock" > en stock </span>
+            <button  class="acheter" id="4">acheter</button>      </div></div>
+
+      <div class="product-item">
+        <img src="assets/ros.jpg" alt="Rose Éternelle">
+        <h3>Rose Éternelle</h3>
+<div class="details off">
+<p class="description">Rose Éternelle est une fragrance romantique et intemporelle qui s’ouvre sur des notes fraîches de rose de Damas et de litchi. Son cœur révèle un bouquet floral riche de jasmin et de muguet, évoquant l’élégance et la passion. En fond, le bois de cèdre et le musc blanc apportent une douceur enveloppante et persistante.</p>
+<span class="en-stock" > en stock </span>
+
+            <button  class="acheter" id="5">acheter</button>      
+    </div></div>
+
+      <div class="product-item">
+        <img src="assets/imag.webp"  alt="Imagination">
+        <h3>Imagination</h3>
+<div class="details off">
+<p class="description">Imagination est une fragrance créative et lumineuse qui s’ouvre sur des notes d’agrumes pétillants comme la bergamote et le citron vert. Son cœur mêle la douceur de la lavande et la fraîcheur de la fleur de thé, évoquant liberté et inspiration. En fond, le cèdre et le musc blanc apportent une profondeur douce, laissant un sillage pur et rêveur.</p>
+<span class="en-stock" > en stock </span>
+            <button  class="acheter" id="6">acheter</button>      </div></div>
+
+    </div>
+  </main>
+
+
+</body>
+</html>

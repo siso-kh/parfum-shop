@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement - Charme Extrait</title>
+    <script src="app.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0; 
+            color: #333;
+        }
+
+        .header-bar {
+            background-color: #bababa;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .header-text {
+            font-family: 'Times New Roman', serif; /* Use a classic font for the script-like text */
+            font-size: 28px;
+            color: #4c4c4c; /* Darker text */
+            font-style: italic;
+        }
+
+        /* Main Layout Container */
+        .container {
+            display: flex;
+            min-height: calc(100vh - 60px); /* Full height minus header */
+        }
+
+        /* Sidebar - Dark Grey Navigation */
+        .sidebar {
+            width: 250px; /* Width similar to the image */
+            background-color: #7d7d7d; /* Darker grey sidebar */
+            padding-top: 20px;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-button {
+            background-color: #555555; /* Dark grey button color */
+            color: white;
+            padding: 10px 20px;
+            margin: 10px 20px;
+            text-align: center;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: block;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Subtle 3D effect */
+            transition: background-color 0.3s;
+        }
+
+        .nav-button:hover {
+            background-color: #444444;
+        }
+
+        /* Main Content Area */
+        .content {
+            flex-grow: 1;
+            padding: 30px;
+            background-color: white; /* White background for the main body */
+        }
+
+        .content h2 {
+            text-align: center;
+            color: #4c4c4c;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        /* Payment Specific Styles */
+        .payment-section {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .order-summary, .payment-form {
+            width: 48%;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px dotted #ddd;
+        }
+
+        .order-item:last-child {
+            border-bottom: none;
+        }
+
+        .total {
+            margin-top: 20px;
+            padding-top: 10px;
+            border-top: 2px solid #ccc;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Include padding in the element's total width and height */
+        }
+
+        .confirm-button {
+            width: 100%;
+            padding: 15px;
+            background-color: #4c4c4c; /* Darker, sophisticated button color */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .confirm-button:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-bar">
+        <div style="position: absolute; left: 20px; top: 10px; height: 40px; width: 40px; background-color: #e0e0e0; border-radius: 50%;"></div>
+        <div class="header-text">Charme Extrait</div>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">
+            <a href="#" class="nav-button" style="background-color: #444; border-left: 5px solid white;">paiement</a>
+        </div>
+
+        <div class="content">
+            <h2>Récapitulatif et Paiement</h2>
+            
+            <div class="payment-section">
+                <div class="order-summary">
+                    <h3>🛒 Votre Commande</h3>
+                    
+                    <div class="total">
+                        <span>**Total à Payer :**</span>
+                        <span>**219,99 €**</span>
+                    </div>
+                </div>
+
+                <div class="payment-form">
+                    <h3>💳 Informations de Paiement</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="cardName">Nom sur la Carte</label>
+                            <input type="text" id="cardName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cardNumber">Numéro de Carte</label>
+                            <input type="text" id="cardNumber" placeholder="XXXX XXXX XXXX XXXX" required>
+                        </div>
+                        <div class="form-group" style="display: flex; justify-content: space-between;">
+                            <div style="width: 48%;">
+                                <label for="expiry">Date d'Expiration</label>
+                                <input type="text" id="expiry" placeholder="MM/AA" required>
+                            </div>
+                            <div style="width: 48%;">
+                                <label for="cvc">CVC</label>
+                                <input type="text" id="cvc" placeholder="XXX" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email de Confirmation</label>
+                            <input type="email" id="email" required>
+                        </div>
+
+                        <button type="submit" class="confirm-button">Confirmer le Paiement de </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

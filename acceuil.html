@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charme Extrait — Émotion en parfum</title>
+  <meta name="description" content="Charme Extrait — Maison de parfums artisanale. Créations olfactives luxueuses, matières premières rares, savoir-faire moderne.">
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        color: #333;
+        min-height: 100vh;
+
+    }
+
+    header.acceuil {
+        text-align: center;
+        padding: 20px 0;
+        background-color: #c9c9d5;
+        border-bottom: 1px solid #aaa;
+        max-height: 70px;
+        text-align: center;
+        justify-content: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        margin-top: -20px;
+    }
+
+    header h1 {
+        font-size: 2.2em;
+        font-weight: normal;
+        margin: 0;
+        justify-content: center;
+        align-items: center;
+    }
+
+    header p {
+        display: none;
+    }
+
+    header hr {
+        display: none;
+    }
+
+    main {
+        padding: 20px 40px;
+    }
+
+    h2 {
+        font-size: 1.5em;
+        margin-top: 25px;
+        margin-bottom: 15px;
+        color: #555;
+    }
+
+    #hero h2 {
+        font-size: 1.8em;
+        font-weight: bold;
+        color: #333;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    #hero p {
+        line-height: 1.6;
+    }
+
+    #hero a {
+        color: #59359a;
+        text-decoration: underline;
+    }
+
+    #editions h2 {
+        border-top: 1px solid #ccc;
+        padding-top: 20px;
+    }
+
+    #editions h3 {
+        font-size: 1.2em;
+        margin-bottom: 5px;
+    }
+    
+    #editions p {
+        margin-top: 0;
+    }
+    
+    #valeurs h2 {
+        border-top: 1px solid #ccc;
+        padding-top: 20px;
+    }
+
+    #valeurs ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    #valeurs li {
+        margin-bottom: 15px;
+    }
+
+    #valeurs h3 {
+        font-size: 1.2em;
+        margin-top: 0;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+    
+    #valeurs h3::before {
+        content: "• ";
+        color: #59359a;
+        font-size: 1.2em;
+        margin-right: 5px;
+    }
+    
+    #valeurs li p {
+        margin-top: 0;
+        margin-left: 20px;
+    }
+
+    #apropos {
+        display: none; 
+    }
+    .carousel-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        perspective: 1000px;
+        overflow: hidden;
+        height: 300px;
+        margin: 40px auto;
+        max-width: 100%;
+        height: 400px;
+        padding: 0;
+    }
+
+    .carousel-circle {
+        position: relative;
+        width: 180px;
+        height: 240px;
+        transform-style: preserve-3d;
+        animation: rotate-3d 10s infinite linear;
+    }
+
+    .carousel-item {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        overflow: hidden;
+        backface-visibility: hidden;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.8s ease-in-out;
+        filter: blur(px);
+    }
+
+    .carousel-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .carousel-item:nth-child(1) { transform: rotateY(  0deg) translateZ(300px); }
+    .carousel-item:nth-child(2) { transform: rotateY( 60deg) translateZ(300px); }
+    .carousel-item:nth-child(3) { transform: rotateY(120deg) translateZ(300px); }
+    .carousel-item:nth-child(4) { transform: rotateY(180deg) translateZ(300px); }
+    .carousel-item:nth-child(5) { transform: rotateY(240deg) translateZ(300px); }
+    .carousel-item:nth-child(6) { transform: rotateY(300deg) translateZ(300px); }
+
+    @keyframes rotate-3d {
+        from {
+            transform: rotateY(0deg);
+        }
+        to {
+            transform: rotateY(360deg);
+        }
+    }
+ </style>
+</head>
+<body>
+ <header class="acceuil">
+ <h1>Charme Extrait</h1>
+    <p>Maison de parfums artisanale</p>
+    <hr>
+  </header>
+
+  <main>
+    <p>Maison de parfums artisanale</p>
+
+    <section id="hero">
+      <h2>Éveillez les souvenirs. Portez une histoire.</h2>
+      <p>Charme Extrait crée des parfums uniques à partir d'ingrédients rares. Chaque flacon raconte une émotion — signé par notre maître parfumeur.</p>
+      <section id="carouselle">
+      <h2>Nos Produits Phares</h2>
+      <div class="carousel-container">
+        <div class="carousel-circle">
+          <div class="carousel-item">
+            <img src="assets/image1.jpg" alt="Parfum 1" />
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image2.jpg" alt="Parfum 2" />
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image2.webp" alt="Parfum 3" />
+          </div>
+          <div class="carousel-item">
+            <img src="assets/images3.avif" alt="Parfum 4" />
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image4.jpg" alt="Parfum 5" />
+          </div>
+          <div class="carousel-item">
+            <img src="assets/image5.jpg" alt="Parfum 6" />
+          </div>
+        </div>
+      </div>
+    </section>
+    </section>
+
+    <section id="editions">
+      <h2>Édition Signature</h2>
+      <article>
+        <h3>1. Extrait de Parfum</h3>
+        <p>L’Extrait de Parfum est la forme la plus noble et la plus concentrée d’un parfum. Composé généralement de 20 % à 40 % d’huiles aromatiques, il offre une intensité remarquable et une tenue exceptionnelle pouvant durer toute la journée, voire plus. Sa richesse olfactive se déploie lentement, révélant des notes profondes, sophistiquées et durables. L’Extrait de Parfum est idéal pour celles et ceux qui recherchent une fragrance marquante, élégante et de haute qualité.</p>
+      </article>
+      <article>
+        <h3>2. Eau de Parfum (EDP)</h3>
+        <p>L’Eau de Parfum représente l’équilibre parfait entre intensité et discrétion. Avec une concentration comprise entre 15 % et 20 % d’essences parfumées, elle offre une excellente tenue de plusieurs heures, tout en restant confortable à porter au quotidien. Ses notes se diffusent harmonieusement au fil de la journée, assurant une présence olfactive chaleureuse et raffinée. L’EDP est souvent le choix le plus polyvalent pour un usage professionnel, personnel ou en soirée.</p>
+      </article>
+      <article>
+        <h3>3. Eau de Toilette (EDT)</h3>
+        <p>Plus légère et plus fraîche que l’Eau de Parfum, l’Eau de Toilette contient entre 5 % et 15 % d’huiles aromatiques. Elle se distingue par une ouverture vive et énergisante, idéale pour un parfum quotidien discret. Sa tenue est plus courte, mais sa fraîcheur la rend parfaite pour les saisons chaudes ou pour ceux qui préfèrent des senteurs moins intenses. L’Eau de Toilette est une option moderne, sobre et efficace pour accompagner la routine de tous les jours.</p>
+      </article>
+      <article>
+        <h3>4. Brume Parfumée (Body Mist)</h3>
+        <p>La Brume Parfumée est la version la plus légère des fragrances, avec une concentration généralement entre 1 % et 3 %. Elle offre un voile parfumé doux et subtil, parfait pour rafraîchir la peau ou les vêtements à tout moment de la journée. Sa diffusion délicate la rend idéale pour les activités quotidiennes, le sport ou les environnements où les parfums trop puissants ne sont pas recommandés. La Brume Parfumée est une solution pratique, fraîche et accessible.</p>
+      </article>
+    </section>
+
+    <section id="valeurs">
+      <h2>Nos valeurs</h2>
+      <ul>
+        <li>
+          <h3>Savoir‑faire</h3>
+          <p>Un atelier familial et une sélection rigoureuse des matières premières.</p>
+        </li>
+        <li>
+          <h3>Durabilité</h3>
+          <p>Emballages recyclables et traçabilité des essences.</p>
+        </li>
+        <li>
+          <h3>Expérience</h3>
+          <p>Service client personnalisé et conseils olfactifs sur mesure.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos de Charme Extrait</h2>
+      <p>Fondée en 2018, Charme Extrait est une maison indépendante dédiée à la création de parfums contemporains. Nous mélangeons héritage et innovation pour offrir des fragrances qui durent et racontent une histoire.</p>
+      <ul>
+          <li>Atelier basé en Europe</li>
+        <li>Sourcing éthique des matières</li>
+        <li>Collections limitées & éditions numérotées</li>
+      </ul>
+    </section>
+   
+  </main>
+
+</body>
+</html>
